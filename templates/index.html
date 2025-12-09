@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Currency Calculator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <span>  </span>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">ایرانیکارت</a></li>
+                    <li><a href="#" class="active">پرداخت ارزی</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="payment-section">
+                <div class="hero-image">
+                    <div class="image-overlay">
+                        <h1>Payment</h1>
+                                            </div>
+                </div>
+
+                <div class="text-content">
+                    <h2>خدمات پرداخت ارزی با ایرانیکارت</h2>
+
+                    <p class="subtitle">
+                        پرداخت ارزی و بین‌المللی از طریق **ویزا کارت**، **مسترکارت** و **پی پال** در سایت‌های خارجی
+                    </p>
+
+                    <p class="description">
+                        امسال تماشاگر نباشید! با سرویس پرداخت ارزی ایرانیکارت، بدون نیاز به ویزا، مسترکارت یا حساب پی‌پال، خریدهای شما را انجام دهید. در جشنواره بلک فرایدی، سفارش‌ها با تضمین امنیت انجام می‌شود و با تضمین امنیت انجام می‌شود تا هیچ تخفیفی را از دست ندهید.
+                    </p>
+                    
+                    <div class="amount-section">
+                        
+                        <p>Currency Price: <span id="currencyPrice"></span></p>
+                        <div>
+                            <!-- <label for="currency">Choose a currency:</label> -->
+                            <select id="currency">
+                                <option value="USD">دلار</option>
+                                <option value="EUR">یورو</option>
+                                <option value="GBP">پوند</option>
+                                <option value="CNY">یوان</option>
+                                <option value="SEK">کرون</option>
+                            </select>
+        
+                            <br><br>
+        
+                            <!-- User enters quantity -->
+                            <!-- <label for="amount">Enter amount:</label> -->
+                            <input type="number" id="amount" placeholder="" value="100">
+        
+                        </div>
+                        <p>قیمت کل(ریال) :<span id="totalPrice"></span></p>
+                             
+                        <button class="request-button">
+                            <span>ثبت درخواست</span>
+                        </button>   
+                        
+                    </div>                   
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+
+
+
+
+  <script src="{{ url_for('static', filename='script.js') }}">
+    
+  </script>
+</body>
+</html>
